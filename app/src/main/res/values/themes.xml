@@ -1,0 +1,11 @@
+<resources>
+    <!-- Tema do app: cores principais em vermelho (botões, campos, destaques) -->
+    <style name="Base.Theme.PokedexApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/vermelho_pokebola</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/vermelho_escuro</item>
+        <item name="colorOnSecondary">@color/white</item>
+    </style>
+
+    <style name="Theme.PokedexApp" parent="Base.Theme.PokedexApp" />
+</resources>

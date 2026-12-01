@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">PokedexApp</string>
+
+    <!-- Login -->
+    <string name="titulo_login">Entrar</string>
+    <string name="dica_nome">Nome</string>
+    <string name="dica_senha">Senha</string>
+    <string name="entrar">Entrar</string>
+    <string name="ir_para_cadastro">Não tem conta? Criar conta</string>
+
+    <!-- Cadastro -->
+    <string name="titulo_cadastro">Criar conta</string>
+    <string name="cadastrar">Cadastrar</string>
+    <string name="voltar_login">Já tenho conta</string>
+
+    <!-- Pokémon -->
+    <string name="bem_vindo">Olá, %1$s!</string>
+    <string name="sair">Sair</string>
+    <string name="titulo_pokemon">Pesquisar Pokémon</string>
+    <string name="dica_numero">Número do Pokémon (ex.: 25)</string>
+    <string name="buscar">Buscar</string>
+    <string name="imagem_pokemon">Imagem do Pokémon</string>
+    <string name="pokebola">Pokébola</string>
+</resources>
